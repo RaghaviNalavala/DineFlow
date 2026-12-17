@@ -1,0 +1,428 @@
+.home-page {
+  --home-order-bg: #ea580c;
+  --home-order-hover: #c2410c;
+  --home-nav-text: #292524;
+  --home-text: #292524;
+  --home-soft: #fff7ed;
+
+  min-height: 100vh;
+  background: #fffaf5;
+  color: var(--home-text);
+  font-family: Arial, sans-serif;
+}
+
+.home-page *,
+.home-page *::before,
+.home-page *::after {
+  box-sizing: border-box;
+}
+
+/* NAVBAR */
+.home-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 16px 5%;
+  background: #ffffff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.home-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--home-order-bg);
+  text-decoration: none;
+}
+
+.home-logo h2 {
+  margin: 0;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.home-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+/* Home, Menu, About, Reservation: identical styling */
+.home-links a,
+.home-links .nav-reservation-btn {
+  display: inline-flex;
+  align-items: center;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  color: var(--home-nav-text);
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.home-links a:hover,
+.home-links .nav-reservation-btn:hover {
+  color: var(--home-order-bg);
+}
+
+.home-auth-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.home-user {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+}
+
+/* Same colour for Order Now, Login, Register and Book A Table */
+.home-page .nav-order-btn,
+.home-page .home-login-btn,
+.home-page .home-register-btn,
+.home-page .reserve-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 19px;
+  min-height: 42px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: var(--home-order-bg);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.home-page .nav-order-btn:hover,
+.home-page .home-login-btn:hover,
+.home-page .home-register-btn:hover,
+.home-page .reserve-btn:hover {
+  background: var(--home-order-hover);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+/* HERO */
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 65px 5%;
+  background: linear-gradient(120deg, #fff7ed, #ffedd5);
+}
+
+.hero-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.hero-tag,
+.section-heading > span,
+.reservation-section > div > span {
+  color: var(--home-order-bg);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 12px;
+  border-radius: 20px;
+  background: #fed7aa;
+}
+
+.hero-content h1 {
+  margin: 18px 0;
+  font-size: clamp(34px, 4.5vw, 64px);
+  line-height: 1.12;
+}
+
+.hero-content h1 span {
+  color: var(--home-order-bg);
+}
+
+.hero-content p,
+.section-heading p,
+.reservation-section p {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #57534e;
+}
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.home-page .explore-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 20px;
+  border: 1px solid var(--home-order-bg);
+  border-radius: 9px;
+  background: #ffffff;
+  color: var(--home-order-hover);
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.home-page .explore-btn:hover {
+  background: #ffedd5;
+}
+
+.hero-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-top: 28px;
+}
+
+.hero-info > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #57534e;
+  font-size: 15px;
+}
+
+.hero-info svg {
+  color: var(--home-order-bg);
+}
+
+.hero-image {
+  flex: 1;
+  min-width: 0;
+}
+
+.hero-image img {
+  display: block;
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.14);
+}
+
+/* POPULAR DISHES */
+.food-section {
+  padding: 48px 5%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.section-heading h2 {
+  margin: 8px 0;
+  font-size: 34px;
+}
+
+.section-heading p {
+  margin: 0;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.food-card {
+  overflow: hidden;
+  border: 1px solid #fed7aa;
+  border-radius: 15px;
+  background: #ffffff;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.food-card img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.food-details {
+  padding: 16px;
+}
+
+.food-details > span {
+  color: var(--home-order-hover);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.food-details h3 {
+  margin: 8px 0;
+}
+
+.food-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.food-bottom button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--home-order-bg);
+  color: white;
+  cursor: pointer;
+}
+
+.home-menu-button {
+  display: flex;
+  justify-content: center;
+  margin-top: 26px;
+}
+
+/* RESERVATION AND FOOTER */
+.reservation-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 10px 5% 40px;
+  padding: 30px;
+  border-radius: 18px;
+  background: #ffedd5;
+}
+
+.reservation-section h2 {
+  margin: 8px 0;
+}
+
+.reservation-section p {
+  margin: 0;
+}
+
+.home-footer {
+  padding: 25px 5%;
+  text-align: center;
+  background: #292524;
+  color: #ffffff;
+}
+
+.home-footer h2 {
+  margin: 0;
+}
+
+.home-footer p {
+  margin: 8px 0;
+}
+
+/* LOGIN / REGISTER FIELDS
+   Works if Login and Register import Home.css too. */
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.auth-card input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]),
+.auth-card select,
+.auth-card textarea {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 15px;
+  border: 1px solid #fb923c;
+  border-radius: 10px;
+  background: #fff1e6;
+  color: #431407;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+.auth-card input::placeholder,
+.auth-card textarea::placeholder {
+  color: #854d35;
+  opacity: 1;
+}
+
+.auth-card input:focus,
+.auth-card select:focus,
+.auth-card textarea:focus {
+  outline: 2px solid #ea4f0c;
+  outline-offset: 2px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+  .home-navbar {
+    justify-content: center;
+  }
+
+  .food-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .home-navbar {
+    position: static;
+    gap: 14px;
+  }
+
+  .home-links {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .home-auth-buttons {
+    justify-content: center;
+  }
+
+  .hero-section {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 35px 5%;
+    gap: 25px;
+  }
+
+  .hero-image img {
+    height: 240px;
+  }
+
+  .food-grid {
+    grid-template-columns: 1fr;
+  }
+}

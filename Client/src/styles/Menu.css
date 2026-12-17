@@ -1,0 +1,257 @@
+.menu-page {
+  min-height: 100vh;
+  background: #fffaf5;
+  color: #431407;
+  padding-bottom: 50px;
+}
+
+.menu-header {
+  height: 75px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  border-bottom: 1px solid #fed7aa;
+}
+
+.menu-header h2 {
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.menu-header h2 span {
+  color: #ea580c;
+}
+
+.menu-cart {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #c2410c;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.menu-heading {
+  text-align: center;
+  padding: 65px 20px 35px;
+}
+
+.menu-heading > p {
+  color: #c2410c;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.menu-heading h1 {
+  font-size: 38px;
+  margin-bottom: 12px;
+  color: #431407;
+}
+
+.menu-heading span {
+  color: #78716c;
+}
+
+.menu-controls {
+  max-width: 1100px;
+  margin: 0 auto 35px;
+  padding: 0 20px;
+}
+
+.menu-search {
+  max-width: 600px;
+  margin: 0 auto 25px;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #ffffff;
+  border: 1px solid #fed7aa;
+  border-radius: 10px;
+  color: #ea580c;
+}
+
+.menu-search:focus-within {
+  border-color: #ea580c;
+  box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.12);
+}
+
+.menu-search input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #431407;
+  font-size: 15px;
+}
+
+.menu-search input::placeholder {
+  color: #78716c;
+}
+
+.menu-categories {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.menu-categories button {
+  padding: 10px 22px;
+  border-radius: 25px;
+  border: 1px solid #fed7aa;
+  background: #ffffff;
+  color: #431407;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.menu-categories button:hover,
+.menu-categories button.active {
+  background: #ea580c;
+  border-color: #ea580c;
+  color: #ffffff;
+}
+
+.food-grid {
+  max-width: 1150px;
+  margin: auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.food-card {
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #fed7aa;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(154, 52, 18, 0.07);
+  transition: transform 0.3s, border-color 0.3s;
+}
+
+.food-card:hover {
+  transform: translateY(-6px);
+  border-color: #ea580c;
+}
+
+.food-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.food-details {
+  padding: 20px;
+}
+
+.food-category {
+  display: inline-block;
+  color: #c2410c;
+  background: #ffedd5;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.food-details h3 {
+  font-size: 19px;
+  margin-bottom: 10px;
+  color: #431407;
+}
+
+.food-details p {
+  color: #78716c;
+  font-size: 14px;
+  line-height: 1.6;
+  min-height: 45px;
+}
+
+.food-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.food-bottom h3 {
+  color: #c2410c;
+  margin: 0;
+}
+
+.food-bottom button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 17px;
+  border: none;
+  border-radius: 7px;
+  background: #ea580c;
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.food-bottom button:hover {
+  background: #c2410c;
+}
+
+.no-food {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #78716c;
+  padding: 40px;
+}
+
+.menu-message {
+  text-align: center;
+  padding: 30px;
+  font-size: 18px;
+  color: #431407;
+}
+
+.menu-error {
+  text-align: center;
+  padding: 25px;
+  color: #b42318;
+}
+
+.menu-error button {
+  padding: 10px 20px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #ea580c;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.menu-error button:hover {
+  background: #c2410c;
+}
+
+@media (max-width: 850px) {
+  .food-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .food-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-heading h1 {
+    font-size: 27px;
+  }
+
+  .menu-header {
+    padding: 0 20px;
+  }
+}

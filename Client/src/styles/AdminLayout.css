@@ -1,0 +1,307 @@
+.admin-shell {
+  --admin-orange: #ea580c;
+  --admin-orange-dark: #c2410c;
+  --admin-cream: #fffaf5;
+  --admin-peach: #ffedd5;
+  --admin-brown: #431407;
+  --admin-border: #fed7aa;
+
+  display: flex;
+  min-height: 100vh;
+  background: var(--admin-cream);
+  color: var(--admin-brown);
+}
+
+.admin-shell,
+.admin-shell * {
+  box-sizing: border-box;
+}
+
+/* Sidebar */
+.admin-shell-sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 14px;
+  background: var(--admin-cream);
+  border-right: 1px solid var(--admin-border);
+  box-shadow: 3px 0 16px rgba(154, 52, 18, 0.06);
+  z-index: 20;
+}
+
+/* DineFlow brand */
+.admin-shell-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 10px 22px;
+  border-bottom: 1px solid var(--admin-border);
+  color: var(--admin-orange);
+}
+
+.admin-shell-brand h2 {
+  margin: 0;
+  font-size: 27px;
+  font-weight: 800;
+  color: var(--admin-brown);
+}
+
+.admin-shell-heading {
+  margin: 24px 12px 12px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #9a3412;
+}
+
+/* Navigation */
+.admin-shell-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 2px 2px 12px;
+  scrollbar-width: thin;
+  scrollbar-color: #fdba74 transparent;
+}
+
+.admin-shell-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: var(--admin-brown);
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.2s, color 0.2s;
+}
+
+.admin-shell-nav-item svg {
+  flex-shrink: 0;
+  color: var(--admin-orange);
+}
+
+.admin-shell-nav-item:hover {
+  background: var(--admin-peach);
+  color: var(--admin-orange-dark);
+}
+
+/* Current page */
+.admin-shell-nav-item.active,
+.admin-shell-nav-item.active:hover {
+  background: var(--admin-orange);
+  color: #ffffff;
+  box-shadow: 0 4px 10px rgba(234, 88, 12, 0.22);
+}
+
+.admin-shell-nav-item.active svg {
+  color: #ffffff;
+}
+
+/* Logout */
+.admin-shell-logout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  margin-top: 12px;
+  padding: 12px;
+  border: 1px solid var(--admin-border);
+  border-radius: 10px;
+  background: var(--admin-peach);
+  color: var(--admin-orange-dark);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.admin-shell-logout:hover {
+  background: var(--admin-orange-dark);
+  color: #ffffff;
+}
+
+/* Main area */
+.admin-shell-main {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Topbar */
+.admin-shell-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 26px;
+  background: #ffffff;
+  border-bottom: 1px solid var(--admin-border);
+  box-shadow: 0 3px 12px rgba(154, 52, 18, 0.05);
+}
+
+.admin-shell-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-shell-title h1 {
+  margin: 0;
+  font-size: 25px;
+  font-weight: 800;
+  color: var(--admin-brown);
+}
+
+.admin-shell-title p {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #9a3412;
+}
+
+/* Admin profile */
+.admin-shell-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 12px 6px 6px;
+  border: 1px solid var(--admin-border);
+  border-radius: 30px;
+  background: var(--admin-cream);
+  color: var(--admin-brown);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.admin-shell-avatar {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--admin-orange);
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.admin-shell-content {
+  padding: 24px;
+}
+
+/* Mobile controls */
+.admin-open-sidebar,
+.admin-close-sidebar {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border: 1px solid var(--admin-border);
+  border-radius: 9px;
+  background: var(--admin-peach);
+  color: var(--admin-orange-dark);
+  cursor: pointer;
+}
+
+.admin-close-sidebar {
+  margin-left: auto;
+}
+
+.admin-sidebar-overlay {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .admin-shell-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100dvh;
+    transform: translateX(-100%);
+    transition: transform 0.25s ease;
+    z-index: 101;
+  }
+
+  .admin-shell-sidebar.sidebar-open {
+    transform: translateX(0);
+  }
+
+  .admin-sidebar-overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(67, 20, 7, 0.45);
+    z-index: 100;
+  }
+
+  .admin-open-sidebar,
+  .admin-close-sidebar {
+    display: inline-flex;
+  }
+
+  .admin-shell-topbar {
+    padding: 14px 16px;
+  }
+
+  .admin-shell-content {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-shell-title h1 {
+    font-size: 19px;
+  }
+
+  .admin-shell-profile span {
+    display: none;
+  }
+
+  .admin-shell-profile {
+    padding: 4px;
+  }
+}
+/* Sidebar links */
+.admin-shell .admin-shell-nav-item {
+  background: transparent;
+  color: #431407;
+  text-decoration: none;
+}
+
+.admin-shell .admin-shell-nav-item svg {
+  color: #ea580c;
+}
+
+.admin-shell .admin-shell-nav-item:hover {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+/* Selected page, including after clicking */
+.admin-shell .admin-shell-nav-item.active,
+.admin-shell .admin-shell-nav-item.active:hover,
+.admin-shell .admin-shell-nav-item[aria-current="page"] {
+  background: #ea580c;
+  color: #ffffff;
+}
+
+.admin-shell .admin-shell-nav-item.active svg,
+.admin-shell .admin-shell-nav-item[aria-current="page"] svg {
+  color: #ffffff;
+}
+
+/* Keyboard focus */
+.admin-shell .admin-shell-nav-item:focus-visible {
+  outline: 2px solid #c2410c;
+  outline-offset: 2px;
+}

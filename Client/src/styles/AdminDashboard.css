@@ -1,0 +1,368 @@
+.admin-dashboard-content {
+  --admin-orange: #ea580c;
+  --admin-hover: #c2410c;
+  --admin-bg: #fffaf5;
+  --admin-light: #ffedd5;
+  --admin-border: #fed7aa;
+  --admin-text: #292524;
+  --admin-muted: #57534e;
+
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 100vh;
+  padding: clamp(16px, 3vw, 36px);
+  background: var(--admin-bg);
+  color: var(--admin-text);
+  font-family: Arial, sans-serif;
+}
+
+.admin-dashboard-content *,
+.admin-dashboard-content *::before,
+.admin-dashboard-content *::after {
+  box-sizing: border-box;
+}
+
+/* Welcome banner */
+.admin-dashboard-content .admin-welcome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: clamp(22px, 4vw, 42px);
+  border: 1px solid var(--admin-border);
+  border-radius: 20px;
+  background: linear-gradient(120deg, #fff7ed, #ffedd5);
+}
+
+.admin-dashboard-content .admin-welcome p {
+  margin: 0 0 10px;
+  color: var(--admin-hover);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+}
+
+.admin-dashboard-content .admin-welcome h2 {
+  margin: 0 0 10px;
+  color: var(--admin-text);
+  font-size: clamp(26px, 3.5vw, 42px);
+  line-height: 1.15;
+}
+
+.admin-dashboard-content .admin-welcome span {
+  color: var(--admin-muted);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.admin-dashboard-content .admin-welcome > svg {
+  flex-shrink: 0;
+  color: var(--admin-orange);
+}
+
+/* Refresh button */
+.admin-dashboard-content .admin-dashboard-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin: 20px 0;
+}
+
+.admin-dashboard-content .admin-dashboard-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 11px 19px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--admin-orange);
+  color: #ffffff;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-dashboard-content .admin-dashboard-actions button:hover:not(:disabled) {
+  background: var(--admin-hover);
+}
+
+.admin-dashboard-content .admin-dashboard-actions button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.admin-dashboard-content .admin-dashboard-actions button:focus-visible {
+  outline: 2px solid var(--admin-hover);
+  outline-offset: 3px;
+}
+
+/* Error message */
+.admin-dashboard-content .admin-dashboard-error {
+  margin-bottom: 18px;
+  padding: 14px 18px;
+  border: 1px solid #fecaca;
+  border-radius: 10px;
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+/* Statistics cards */
+.admin-dashboard-content .admin-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr));
+  gap: 18px;
+}
+
+.admin-dashboard-content .admin-stat-card {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid var(--admin-border);
+  border-radius: 15px;
+  background: #ffffff;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.admin-dashboard-content .stat-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--admin-muted);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.admin-dashboard-content .stat-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--admin-light);
+  color: var(--admin-orange);
+}
+
+.admin-dashboard-content .stat-top > svg {
+  color: var(--admin-orange);
+}
+
+.admin-dashboard-content .admin-stat-card h2 {
+  margin: 14px 0 8px;
+  color: var(--admin-text);
+  font-size: clamp(24px, 2.5vw, 34px);
+  overflow-wrap: anywhere;
+}
+
+.admin-dashboard-content .admin-stat-card p {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  color: var(--admin-muted);
+  font-size: 14px;
+}
+
+.admin-dashboard-content .admin-stat-card p svg {
+  color: var(--admin-orange);
+}
+
+/* Business overview and other sections */
+.admin-dashboard-content .admin-section {
+  margin-top: 24px;
+  padding: clamp(16px, 2vw, 24px);
+  border: 1px solid var(--admin-border);
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+.admin-dashboard-content .section-title {
+  margin-bottom: 18px;
+}
+
+.admin-dashboard-content .section-title h2 {
+  margin: 0 0 5px;
+  color: var(--admin-text);
+  font-size: 23px;
+}
+
+.admin-dashboard-content .section-title p {
+  margin: 0;
+  color: var(--admin-muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Recent orders table */
+.admin-dashboard-content .admin-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--admin-border);
+  border-radius: 12px;
+}
+
+.admin-dashboard-content .admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.admin-dashboard-content .admin-table th,
+.admin-dashboard-content .admin-table td {
+  padding: 14px 16px;
+  text-align: left;
+}
+
+.admin-dashboard-content .admin-table th {
+  background: var(--admin-light);
+  color: var(--admin-text);
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.admin-dashboard-content .admin-table td {
+  border-top: 1px solid #ffedd5;
+  color: var(--admin-text);
+  font-size: 14px;
+}
+
+.admin-dashboard-content .admin-table tbody tr:hover {
+  background: #fff7ed;
+}
+
+/* Order status badges */
+.admin-dashboard-content .order-status {
+  display: inline-block;
+  padding: 5px 11px;
+  border-radius: 20px;
+  background: #f5f5f4;
+  color: #44403c;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.admin-dashboard-content .order-status.pending,
+.admin-dashboard-content .order-status.preparing {
+  background: #ffedd5;
+  color: #9a3412;
+}
+
+.admin-dashboard-content .order-status.ready,
+.admin-dashboard-content .order-status.served,
+.admin-dashboard-content .order-status.completed {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.admin-dashboard-content .order-status.cancelled,
+.admin-dashboard-content .order-status.canceled {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* Popular dishes */
+.admin-dashboard-content .popular-dishes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.admin-dashboard-content .dish-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  border: 1px solid var(--admin-border);
+  border-radius: 12px;
+  background: #fffaf5;
+}
+
+.admin-dashboard-content .dish-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--admin-light);
+  color: var(--admin-orange);
+}
+
+.admin-dashboard-content .dish-info {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.admin-dashboard-content .dish-info h3,
+.admin-dashboard-content .dish-sales h3 {
+  margin: 0 0 4px;
+  font-size: 16px;
+  color: var(--admin-text);
+}
+
+.admin-dashboard-content .dish-info p,
+.admin-dashboard-content .dish-sales p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--admin-muted);
+}
+
+.admin-dashboard-content .dish-sales {
+  text-align: right;
+}
+
+.admin-dashboard-content .dish-sales h3 {
+  color: var(--admin-hover);
+}
+
+/* Dashboard status */
+.admin-dashboard-content .admin-summary {
+  margin-top: 24px;
+  padding: 22px;
+  border: 1px solid var(--admin-border);
+  border-radius: 16px;
+  background: var(--admin-light);
+}
+
+.admin-dashboard-content .admin-summary svg {
+  color: var(--admin-orange);
+}
+
+.admin-dashboard-content .admin-summary h3 {
+  margin: 8px 0;
+  color: var(--admin-text);
+}
+
+.admin-dashboard-content .admin-summary p {
+  margin: 0;
+  color: var(--admin-muted);
+  font-size: 14px;
+}
+
+/* Small screens */
+@media (max-width: 600px) {
+  .admin-dashboard-content .admin-welcome > svg {
+    display: none;
+  }
+
+  .admin-dashboard-content .admin-dashboard-actions {
+    justify-content: flex-start;
+  }
+
+  .admin-dashboard-content .admin-table th,
+  .admin-dashboard-content .admin-table td {
+    padding: 12px;
+  }
+
+  .admin-dashboard-content .dish-row {
+    flex-wrap: wrap;
+  }
+}

@@ -1,0 +1,183 @@
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  background: #111827;
+}
+
+.sidebar {
+  width: 250px;
+  background: #1f2937;
+  padding: 28px 18px;
+  border-right: 1px solid #374151;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #aa22c5;
+  margin-bottom: 50px;
+}
+
+.brand h2 {
+  color: #ffffff;
+  font-size: 23px;
+}
+
+.nav-label {
+  color: #af9ca0;
+  font-size: 11px;
+  margin-bottom: 18px;
+  letter-spacing: 1px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 9px;
+  color: #d1d5db;
+  background: transparent;
+  border: none;
+  border-radius: 9px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.nav-item:hover,
+.nav-item.active {
+  background: #546516;
+  color: white;
+}
+
+.main-content {
+  flex: 1;
+  padding: 30px;
+  min-width: 0;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.topbar h2 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.topbar p {
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+.profile {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #16a34a;
+  font-weight: 700;
+}
+
+.welcome {
+  background: linear-gradient(120deg, #14532d, #166534);
+  padding: 40px;
+  border-radius: 16px;
+  margin-bottom: 28px;
+}
+
+.welcome > p:first-child {
+  color: #bbf7d0;
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+
+.welcome h1 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.welcome p {
+  color: #dcfce7;
+  font-size: 14px;
+}
+
+.primary-btn {
+  margin-top: 24px;
+  padding: 12px 22px;
+  background: #fff;
+  color: #166534;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  background: #1f2937;
+  border: 1px solid #374151;
+  padding: 25px;
+  border-radius: 13px;
+}
+
+.stat-card p {
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+.stat-card h2 {
+  font-size: 28px;
+  margin: 16px 0;
+}
+
+.stat-card span {
+  color: #22c55e;
+  font-size: 12px;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 75px;
+    padding: 20px 10px;
+  }
+
+  .brand h2,
+  .nav-label,
+  .nav-item span {
+    display: none;
+  }
+
+  .nav-item {
+    justify-content: center;
+    padding: 14px 5px;
+  }
+
+  .main-content {
+    padding: 18px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome {
+    padding: 25px;
+  }
+
+  .welcome h1 {
+    font-size: 25px;
+  }
+}
